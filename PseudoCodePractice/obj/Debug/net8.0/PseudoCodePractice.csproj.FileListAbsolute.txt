@@ -1,0 +1,14 @@
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\bin\Debug\net8.0\PseudoCodePractice.exe
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\bin\Debug\net8.0\PseudoCodePractice.deps.json
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\bin\Debug\net8.0\PseudoCodePractice.runtimeconfig.json
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\bin\Debug\net8.0\PseudoCodePractice.dll
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\bin\Debug\net8.0\PseudoCodePractice.pdb
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.AssemblyInfoInputs.cache
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.AssemblyInfo.cs
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.csproj.CoreCompileInputs.cache
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.dll
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\refint\PseudoCodePractice.dll
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.pdb
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\PseudoCodePractice.genruntimeconfig.cache
+C:\Mayuri\Projects\PseudoCodePractice\PseudoCodePractice\obj\Debug\net8.0\ref\PseudoCodePractice.dll
